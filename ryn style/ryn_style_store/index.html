@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808"><title>RYN STYLE | Men's Streetwear</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline">RYN STYLE — WINTER DROP 001</div>
+<header class="header">
+  <a class="brand" href="#"><img src="assets/ryn-logo.jpeg" alt="RYN STYLE logo"></a>
+  <nav><a href="#collection">COLLECTION</a><a href="#story">OUR STORY</a><a href="#contact">CONTACT</a></nav>
+  <button class="bag" id="bagOpen">BAG <span id="count">0</span></button>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">MEN'S STREETWEAR · MOROCCO</p><h1>OWN<br><em>YOUR STYLE.</em></h1>
+ <p>Everyday streetwear. A clean look, made to move with you.</p><a class="cta" href="#collection">DISCOVER THE DROP <b>↘</b></a></div>
+ <div class="hero-photo"><img src="assets/black.jpeg" alt="Black RYN puffer jacket"><span>DROP<br>001</span></div>
+ <div class="hero-foot"><span>RYN STYLE / 001</span><span>WINTER ESSENTIALS</span><span>SCROLL TO EXPLORE ↓</span></div>
+</section>
+<section class="story" id="story"><p class="eyebrow">THE RYN ATTITUDE</p><h2>LESS NOISE.<br><span>MORE PRESENCE.</span></h2><p>Modern men's streetwear with a focus on everyday essentials.</p></section>
+<section class="collection" id="collection">
+ <div class="section-title"><div><p class="eyebrow">THE FIRST DROP</p><h2>WINTER<br>ESSENTIALS<span>.</span></h2></div><p>One puffer jacket.<br>Five color options.</p></div>
+ <div class="product">
+  <div class="gallery"><img id="mainImage" src="assets/black.jpeg" alt="RYN puffer jacket">
+   <div class="thumbs">
+    <button class="thumb active" data-color="Black" data-img="assets/black.jpeg"><img src="assets/black.jpeg" alt="Black"></button>
+    <button class="thumb" data-color="Beige" data-img="assets/beige.jpeg"><img src="assets/beige.jpeg" alt="Beige"></button>
+    <button class="thumb" data-color="Grey" data-img="assets/grey.jpeg"><img src="assets/grey.jpeg" alt="Grey"></button>
+    <button class="thumb" data-color="Dark Green" data-img="assets/green.jpeg"><img src="assets/green.jpeg" alt="Dark green"></button>
+    <button class="thumb" data-color="Light Blue" data-img="assets/blue.jpeg"><img src="assets/blue.jpeg" alt="Light blue"></button>
+   </div>
+  </div>
+  <div class="details"><p class="eyebrow">RYN STYLE / OUTERWEAR</p><h3>RYN PUFFER<br>JACKET</h3>
+   <p class="desc">A cold-weather essential with a clean streetwear look.</p>
+   <p class="price">180 DH</p>
+   <div class="option"><div><b>COLOR</b><span id="colorName">BLACK</span></div>
+    <div class="colors">
+     <button class="dot chosen" style="--c:#111" data-color="Black" aria-label="Black"></button>
+     <button class="dot" style="--c:#d9d0bf" data-color="Beige" aria-label="Beige"></button>
+     <button class="dot" style="--c:#aaa8a7" data-color="Grey" aria-label="Grey"></button>
+     <button class="dot" style="--c:#06432f" data-color="Dark Green" aria-label="Dark green"></button>
+     <button class="dot" style="--c:#a9c9e6" data-color="Light Blue" aria-label="Light blue"></button>
+    </div>
+   </div>
+   <div class="option"><div><b>SIZE</b><span id="sizeName">SELECT SIZE</span></div>
+    <div class="sizes"><button>XS</button><button>S</button><button>M</button><button>L</button><button>XL</button><button>XXL</button><button>XXXL</button></div>
+    <small>Size availability must be confirmed for each color before launch.</small>
+   </div>
+   <button class="add" id="add">ADD TO BAG <b>↗</b></button>
+   <p class="note">MEN'S STREETWEAR · FIVE COLORWAYS · MOROCCO</p>
+  </div>
+ </div>
+</section>
+<section class="manifesto"><p class="eyebrow">RYN STYLE — DROP 001</p><h2>YOUR CITY.<br>YOUR RULES.<br><em>YOUR STYLE.</em></h2></section>
+</main>
+<footer id="contact"><img src="assets/ryn-logo.jpeg" alt="RYN STYLE"><p>MEN'S STREETWEAR · MOROCCO</p><small>© RYN STYLE. ALL RIGHTS RESERVED.</small></footer>
+<div class="shade" id="shade"></div><aside class="drawer" id="drawer"><div class="drawer-head"><h2>YOUR BAG <span id="bagCount">0</span></h2><button id="bagClose">×</button></div><div id="items" class="items"><p>Your bag is empty.</p></div><p class="disclaimer">Demo store: product price, stock and delivery are not configured yet.</p><button class="add" id="order">ORDER VIA WHATSAPP</button></aside>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
